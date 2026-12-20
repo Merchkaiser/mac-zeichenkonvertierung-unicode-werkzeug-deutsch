@@ -1,0 +1,8 @@
+visibility: public
+default_branch: main
+has_issues: true
+has_projects: false
+has_wiki: false
+license: GNU General Public License v3.0
+description: Mac-Zeichenkonvertierung für Unicode-Kapitälchen, Hochstellung, Tiefstellung, mathematische Zeichen, Script, Fraktur, Doublestruck, Sans-serif, Monospace und Fullwidth.
+topics: macos unicode zeichenkonvertierung keyboard-maestro swift appkit textwerkzeuge

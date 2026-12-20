@@ -1,3 +1,3 @@
 Version: 1.0.0
-Release title: Mac-Zeichenkonvertierung Unicode-Werkzeug 1.0.0
-Release description: Deutsche, veröffentlichungsfertige HTML-Produktseite und vollständige Unicode-Zeichenzuordnungsreferenz für macOS-Textkonvertierungsabläufe.
+Release title: Character Conversion Toolkit 1.0.0
+Release description: Complete macOS character conversion utility and standalone offline product page.

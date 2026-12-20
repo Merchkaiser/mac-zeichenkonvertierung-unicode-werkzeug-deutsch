@@ -1,1 +1,1 @@
-Mac-Zeichenkonvertierung und Unicode-Werkzeug für macOS
+Mac-Zeichenkonvertierung und Unicode-Zeichenstil-Werkzeug für macOS
